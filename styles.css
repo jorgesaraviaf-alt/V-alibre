@@ -1,0 +1,74 @@
+/* Importa la fuente moderna desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  color-scheme: dark;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Base global y Fondo de la página */
+body {
+  margin: 0;
+  min-height: 100vh;
+  /* Fondo exacto oscuro con destellos cyan sutiles en los lados */
+  background-color: #0b1120;
+  background-image: 
+    radial-gradient(circle at 0% 50%, rgba(45, 212, 191, 0.12), transparent 40%),
+    radial-gradient(circle at 100% 50%, rgba(45, 212, 191, 0.12), transparent 40%);
+}
+
+/* Reset básico */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a, button {
+  text-decoration: none;
+  outline: none;
+}
+
+/* =========================================
+   EFECTOS PREMIUM (GLASSMORPHISM Y NEÓN)
+   ========================================= */
+
+/* Tarjetas de Beneficios (Efecto Cristal + Brillo Neón) */
+.glass-card-premium {
+  background: linear-gradient(180deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.9) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 20px;
+  /* Borde iluminado exacto */
+  border: 1px solid rgba(45, 212, 191, 0.4);
+  /* Sombra interior y exterior para el brillo */
+  box-shadow: 
+    0 0 25px rgba(45, 212, 191, 0.15), 
+    inset 0 0 15px rgba(45, 212, 191, 0.05);
+  transition: all 0.4s ease;
+}
+
+.glass-card-premium:hover {
+  border-color: rgba(45, 212, 191, 0.7);
+  box-shadow: 
+    0 0 35px rgba(45, 212, 191, 0.3), 
+    inset 0 0 20px rgba(45, 212, 191, 0.15);
+  transform: translateY(-5px);
+}
+
+/* Cajas de los Iconos dentro de las tarjetas de beneficios */
+.icon-box {
+  background: linear-gradient(180deg, rgba(71, 85, 105, 0.6) 0%, rgba(30, 41, 59, 0.9) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5), inset 0 2px 4px rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+}
+
+/* Animación sutil para la imagen del hero */
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
